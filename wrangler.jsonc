@@ -46,14 +46,14 @@
 		{
 			"binding": "DB",
 			"database_name": "company-brain",
-			"database_id": "00000000-0000-0000-0000-000000000000",
+			"database_id": "cc7cbebc-4272-4c10-81c2-a0e31a0d5907",
 			"migrations_dir": "drizzle"
 		}
 	],
 	"kv_namespaces": [
 		{
 			"binding": "BRAIN_KV",
-			"id": "company_brain_kv"
+			"id": "0520ac58aac24f26a7c016a999d8fd86"
 		}
 	],
 	"durable_objects": {
